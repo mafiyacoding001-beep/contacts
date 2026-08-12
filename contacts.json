@@ -12,6 +12,12 @@
       "netCallId": "BHOLABHAI5692",
       "repoDetails": "{"name":"bholabhai5692","netCallId":"bholabhai5692","repo":"https://github.com/bholabhai5692/netcall-connections"}",
       "isFavorite": false
+    },
+    {
+      "name": "sundartkur22665-rgb",
+      "netCallId": "SUNDARTKUR22665-RGB",
+      "repoDetails": "{"name":"sundartkur22665-rgb","netCallId":"sundartkur22665-rgb","repo":"https://github.com/sundartkur22665-rgb/netcall-connections"}",
+      "isFavorite": false
     }
   ],
   "pipeline_status": "Mutual QR Barcode GitHub Contacts Sync Pipeline Active ✓"
