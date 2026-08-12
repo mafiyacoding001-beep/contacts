@@ -1,0 +1,18 @@
+{
+  "app": "NetCall HD Voice",
+  "repository": "contacts",
+  "owner": {
+    "name": "mafiyacoding001-beep",
+    "netCallId": "mafiyacoding001-beep",
+    "roomCode": "8839"
+  },
+  "scanned_contacts": [
+    {
+      "name": "bholabhai5692",
+      "netCallId": "BHOLABHAI5692",
+      "repoDetails": "{"name":"bholabhai5692","netCallId":"bholabhai5692","repo":"https://github.com/bholabhai5692/netcall-connections"}",
+      "isFavorite": false
+    }
+  ],
+  "pipeline_status": "Mutual QR Barcode GitHub Contacts Sync Pipeline Active ✓"
+}
